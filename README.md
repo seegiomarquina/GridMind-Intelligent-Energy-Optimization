@@ -1,4 +1,4 @@
-# ⚡ GridMind AI — Intelligent Energy Forecasting & Grid Optimization
+# GridMind AI — Intelligent Energy Forecasting & Grid Optimization
 
 ### AI-Powered Smart Grid Intelligence and Decision Support System
 
